@@ -158,6 +158,7 @@ const BUILTIN_CAPS: Record<string, ProviderCaps> = {
   xai: XAI,
   huggingface: HUGGINGFACE,
   nvidia: NVIDIA,
+  genmagic: OPENAI_STRICT,
   minimax: MINIMAX,
   llamacpp: LLAMACPP,
   mlx: MLX,

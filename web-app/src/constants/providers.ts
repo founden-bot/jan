@@ -399,4 +399,27 @@ export const predefinedProviders = [
     ],
     models: [],
   },
+  {
+    active: true,
+    api_key: '',
+    base_url: 'https://genmagic.co/api/v1',
+    explore_models_url: 'https://genmagic.co/models',
+    provider: 'genmagic',
+    settings: [
+      {
+        key: 'api-key',
+        title: 'API Key',
+        description:
+          "The GenMagic API uses API keys for authentication. Visit your [API Keys](https://genmagic.co/get-api-key) page to create a key for 450+ pay-as-you-go and :free models.",
+        controller_type: 'input',
+        controller_props: {
+          placeholder: 'Insert API Key',
+          value: '',
+          type: 'password',
+          input_actions: ['unobscure', 'copy'],
+        },
+      },
+    ],
+    models: [],
+  },
 ]
